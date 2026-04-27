@@ -1,0 +1,5 @@
+Nama: Nicholas Driyadis Tjoe
+NIM: 2802461321
+Kelas: LE01
+
+Testing buat file dan commit github 27 April 2026, sesi nya memabahas tentang cara membuat akun git dan git hub melalui alfhisa.vercel.app (website milik lecture Software Enginering).
